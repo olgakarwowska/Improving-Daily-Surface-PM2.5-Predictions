@@ -2,23 +2,6 @@ Hello,
 
 Thank you for showing interest in the Masters Thesis "Improving Daily Surface PM2.5 Predictions in Poland Using Machine Learning and Satellite Aerosol Optical Depth" by Olga Karwowska, supervised by Maarten Krol (Wageningen University & Resrearch) and Magdalena Reizer (Warsaw University of Technology).
 
-
-This folder include + (/location):
-1. Raw datasets used in this project (MODIS AOD data, CAMS AQ Forecast and Reanalysis, ERA5 weather reanalysis, surface PM2.5 measurements and station metadata in Poland) (/raw datasets)
-
-2. Processed datasets, which contain raw datasets matched to the points used for forecast validation of developed models (/processed datasets)
-
-3. JupyterNotebook scripts, used while working on this project (/scripts)
-
-4. All results obtained in this projects (/results)
-
-5. All models developed in this project (/trained models)
-
-6. Final thesis presentation in a PowerPoint format (/report)
-
-7. Scientific report in a .pdf and .docx formats (/report)
-
-
 Additional information to this folder contents:
 
 1. Datasets sources:
